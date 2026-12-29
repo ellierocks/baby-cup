@@ -1,10 +1,3 @@
-# Baby Cup
-
-The season format is in [SEASON.md](SEASON.md); running, checking and deploying are in [README.md](README.md).
-
-- `data/season.json`, `.env*` and Speedrun.com caches stay out of Git. Production state lives in Redis.
-- Category Extensions don't count toward the all-time score, and a GameCube board is the result that counts.
-
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
